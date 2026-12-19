@@ -1,16 +1,13 @@
-## Hi there 👋
+# Zero Op Code
 
-<!--
-**gpucliff-cpu/gpucliff-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Systems and graphics engineering, from C to GPU architecture.**
 
-Here are some ideas to get you started:
+I'm an aspiring systems and graphics engineer interested in how memory, architecture, and algorithms shape rendering and AI performance. I'm building my foundation in C and C++, Linux systems programming, memory management, data structures, and the math behind graphics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## First project · Open-source image upscaling
+
+My first milestone is a simple spatial upscaler. I plan to start with a CPU baseline, port it to the GPU, and measure image quality and runtime on the same inputs. From there, I want to explore temporal reconstruction and machine learning, with the long-term goal of contributing open alternatives to technologies like NVIDIA DLSS and AMD FSR.
+
+## Long-term direction · An independent GPU stack
+
+I want to explore alternatives to CUDA for GPU compute and eventually found a GPU technology company that develops software and hardware. Along the way, I want to build an open-source community where contributors can reproduce benchmarks, compare approaches, and develop new ideas together.
