@@ -1,4 +1,4 @@
-![Zero Op Code — Systems, graphics, and GPU compute. From C to GPU architecture.](./zero-op-terminal.gif)
+![Zero Op Code — Systems, graphics, and GPU compute. From C to GPU architecture.](https://raw.githubusercontent.com/gpucliff-cpu/gpucliff-cpu/45747c5845bc4c3f5a7ad25a7fe9d814a89100a1/zero-op-terminal.gif)
 
 I'm working toward systems and graphics engineering, with an interest in how memory, architecture, and algorithms shape rendering and AI performance.
 
