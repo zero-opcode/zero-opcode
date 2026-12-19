@@ -1,6 +1,18 @@
 ![Zero Op Code — Systems, graphics, and GPU compute. From C to GPU architecture.](./zero-op-terminal.gif)
 
-I'm an aspiring systems and graphics engineer interested in how memory, architecture, and algorithms shape rendering and AI performance. I'm building my foundation in C and C++, Linux systems programming, memory management, data structures, and the math behind graphics.
+I'm working toward systems and graphics engineering, with an interest in how memory, architecture, and algorithms shape rendering and AI performance.
+
+## Full-stack background
+
+I started with front-end and back-end web development.
+
+## Currently studying
+
+![C, C++, and Linux](https://skillicons.dev/icons?i=c,cpp,linux&theme=dark)
+
+- **Systems** · C and C++, Linux systems programming, memory management, and data structures
+- **Architecture** · How CPUs, GPUs, and memory systems execute workloads
+- **Graphics** · Graphics math, rendering, GPU programming, and performance profiling
 
 ## First project · Open-source image upscaling
 
