@@ -1,6 +1,4 @@
-# Zero Op Code
-
-**Systems and graphics engineering, from C to GPU architecture.**
+![Zero Op Code — Systems, graphics, and GPU compute. From C to GPU architecture.](./zero-op-terminal.gif)
 
 I'm an aspiring systems and graphics engineer interested in how memory, architecture, and algorithms shape rendering and AI performance. I'm building my foundation in C and C++, Linux systems programming, memory management, data structures, and the math behind graphics.
 
