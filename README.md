@@ -6,6 +6,8 @@ I'm working toward systems and graphics engineering, with an interest in how mem
 
 I started with front-end and back-end web development.
 
+![HTML, CSS, JavaScript, TypeScript, Python, Java, PHP, React, Node.js, Express, PostgreSQL, MySQL, MongoDB, Git, and Docker](https://skillicons.dev/icons?i=html,css,js,ts,python,java,php,react,nodejs,express,postgres,mysql,mongodb,git,docker&perline=8&theme=dark)
+
 ## Currently studying
 
 ![C, C++, and Linux](https://skillicons.dev/icons?i=c,cpp,linux&theme=dark)
